@@ -99,19 +99,12 @@ export const Skills: React.FC = () => {
       case 'capcut':
         return (
           <div className="w-16 h-16 rounded-xl bg-black border border-white/30 flex items-center justify-center shadow-lg">
-            {/* CapCut mark: open brackets joined by a crossed "cut" */}
-            <svg
-              viewBox="0 0 24 24"
-              className="w-10 h-10"
-              fill="none"
-              stroke="white"
-              strokeWidth={2.2}
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M9 6.5H5a1.5 1.5 0 0 0-1.5 1.5v8A1.5 1.5 0 0 0 5 17.5h4" />
-              <path d="M15 6.5h4a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-4" />
-              <path d="M9 6.5l6 11M15 6.5l-6 11" />
+            {/* Official CapCut mark (path from selfh.st/icons, CC BY 4.0) */}
+            <svg viewBox="0 0 512 512" className="w-9 h-9" aria-hidden="true">
+              <path
+                fill="white"
+                d="M512 138.4V58.5l-96 50.4v-3c0-31.8-22.8-51-55.8-51H55.8C21 54.9 0 74.1 0 106v80.4L134.4 256L0 326.2v80.4C0 437.8 21 457 55.8 457h304.3c33 0 55.8-19.2 55.8-50.4v-4.2l96 51v-81L288.7 256zM211.3 295.6l165.1 86.5H45.6zM375.2 130l-163.9 85.8L45.6 130z"
+              />
             </svg>
           </div>
         );
