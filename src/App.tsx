@@ -76,11 +76,11 @@ export default function App() {
             {/* (01) About Section */}
             <About />
 
-            {/* (02) Services Section */}
-            <Services />
-
-            {/* (03) Selected Work Section */}
+            {/* (02) Selected Work Section */}
             <Work />
+
+            {/* (03) Services Section */}
+            <Services />
 
             {/* (04) Experience Section */}
             <Experience />

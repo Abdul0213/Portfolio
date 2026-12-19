@@ -57,8 +57,8 @@ export const PORTFOLIO_LINKS = {
 
 export const NAV_LINKS = [
   { label: 'About', href: '#about', index: '01' },
-  { label: 'Services', href: '#services', index: '02' },
-  { label: 'Work', href: '#work', index: '03' },
+  { label: 'Work', href: '#work', index: '02' },
+  { label: 'Services', href: '#services', index: '03' },
   { label: 'Experience', href: '#experience', index: '04' },
   { label: 'Skills', href: '#skills', index: '05' },
   { label: 'Education', href: '#education', index: '06' },
