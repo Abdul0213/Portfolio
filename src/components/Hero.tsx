@@ -184,7 +184,7 @@ export const Hero: React.FC<HeroProps> = ({ isLoaded }) => {
       {/* Bottom band copy */}
       <div
         ref={contentRef}
-        className="relative z-10 min-h-[100svh] lg:min-h-0 lg:h-full max-w-[90rem] mx-auto px-6 md:px-12 pt-28 pb-8 flex flex-col"
+        className="relative z-10 min-h-[100svh] lg:min-h-0 lg:h-full max-w-[96rem] mx-auto px-6 md:px-12 pt-28 pb-8 flex flex-col"
       >
         <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 content-end lg:content-center items-end lg:items-center">
           {/* Left: identity + headline */}
