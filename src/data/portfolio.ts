@@ -1,5 +1,5 @@
 /**
- * Portfolio Data for Abdul Rehman — Graphic Designer
+ * Portfolio Data for Abdul Rehman - Graphic Designer
  * Single source of truth for all content, links, projects, experience, and skills.
  */
 
@@ -92,9 +92,9 @@ export const MARQUEE_ROW_2 = [
 ];
 
 export const ABOUT_DATA = {
-  label: '(01) — ABOUT ME',
+  label: '(01) - ABOUT ME',
   statement:
-    "Hi, I'm Abdul Rehman — a self-taught Graphic Designer with 3+ years of hands-on experience, driven by creativity and curiosity. With a sharp eye for detail and a love for clean, bold visuals, I specialize in digital design, UI/UX and branding. I thrive on learning new tools and turning ideas into designs that not only look great but work.",
+    "Hi, I'm Abdul Rehman - a self-taught Graphic Designer with 3+ years of hands-on experience, driven by creativity and curiosity. With a sharp eye for detail and a love for clean, bold visuals, I specialize in digital design, UI/UX and branding. I thrive on learning new tools and turning ideas into designs that not only look great but work.",
   stats: [
     { value: '3+', label: 'Years Experience' },
     { value: '3', label: 'Companies' },

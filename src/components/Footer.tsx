@@ -110,7 +110,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom bar */}
         <div className="footer-bottom pt-6 border-t border-[#2A2A2A] flex flex-col sm:flex-row justify-between items-center gap-3 text-xs font-mono text-[#5C5C5C]">
-          <div>© 2026 Abdul Rehman — Designed &amp; built in Lahore.</div>
+          <div>© 2026 Abdul Rehman - Designed &amp; built in Lahore.</div>
           <div>All Rights Reserved</div>
         </div>
       </div>

@@ -151,7 +151,7 @@ export const Hero: React.FC<HeroProps> = ({ isLoaded }) => {
         <div className="hero-art-inner absolute inset-0 will-change-transform">
           <Image
             src={heroKeyArt}
-            alt="Key art by Abdul Rehman — a young man in an Argentina shirt before a glowing violet halo"
+            alt="Key art by Abdul Rehman - a young man in an Argentina shirt before a glowing violet halo"
             fill
             priority
             placeholder="blur"
@@ -241,7 +241,7 @@ export const Hero: React.FC<HeroProps> = ({ isLoaded }) => {
               Abdul <span className="text-[#7B5CFF]">Rehman</span>
             </h2>
             <p className="hero-fade-up mt-2 font-display font-bold text-base sm:text-lg lg:text-base text-white leading-snug">
-              Design that gets noticed — and gets results.
+              Design that gets noticed - and gets results.
             </p>
             <p className="hero-fade-up mt-2.5 text-sm sm:text-base lg:text-sm text-white/90 leading-relaxed">
               A self-taught graphic designer with 3+ years of crafting brand identities,

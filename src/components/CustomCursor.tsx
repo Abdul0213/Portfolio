@@ -132,7 +132,7 @@ export const CursorProvider: React.FC<{ children: React.ReactNode }> = ({ childr
         <>
           {/* Inner dot: solid white with a thin dark outline and soft white glow, so it reads
               on dark, light and purple backgrounds alike.
-              Only size/colour transition in CSS — GSAP owns the transform, so a CSS transform
+              Only size/colour transition in CSS - GSAP owns the transform, so a CSS transform
               transition would make the cursor lag and drift. */}
           <div
             ref={dotRef}

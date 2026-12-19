@@ -1,4 +1,4 @@
-# Abdul Rehman — Graphic Designer Portfolio
+# Abdul Rehman - Graphic Designer Portfolio
 
 Animated editorial portfolio built with Next.js (App Router), React 19, Tailwind CSS v4, GSAP and Lenis.
 
@@ -20,8 +20,8 @@ Animated editorial portfolio built with Next.js (App Router), React 19, Tailwind
 
 ## Structure
 
-- `src/app/` — Next.js entry: `layout.tsx` (metadata, fonts, global CSS), `page.tsx`, `icon.svg`
-- `src/App.tsx` — client root that composes every section
-- `src/components/` — sections and effects (cursor, liquid ripple, smooth scroll, …)
-- `src/data/portfolio.ts` — all copy, projects, experience and tools
-- `public/` — static files served from `/` (images in `public/images/`, the CV PDF)
+- `src/app/` - Next.js entry: `layout.tsx` (metadata, fonts, global CSS), `page.tsx`, `icon.svg`
+- `src/App.tsx` - client root that composes every section
+- `src/components/` - sections and effects (cursor, liquid ripple, smooth scroll, …)
+- `src/data/portfolio.ts` - all copy, projects, experience and tools
+- `public/` - static files served from `/` (images in `public/images/`, the CV PDF)

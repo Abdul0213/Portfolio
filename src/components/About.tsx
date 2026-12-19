@@ -351,7 +351,7 @@ export const About: React.FC = () => {
         </div>
 
         {/* Large Statement Paragraph (Scrubbed Word by Word) */}
-        <div className="max-w-5xl mb-24">
+        <div className="mb-24">
           <p
             ref={statementRef}
             className="font-display font-bold text-2xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight leading-[1.25] select-none"

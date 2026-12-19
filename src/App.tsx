@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Abdul Rehman — Creative Portfolio
+ * Abdul Rehman - Creative Portfolio
  * Production-ready, fully animated editorial portfolio.
  */
 

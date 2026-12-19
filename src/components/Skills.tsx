@@ -213,7 +213,7 @@ export const Skills: React.FC = () => {
         {/* Section Header */}
         <div className="mb-16">
           <div className="flex items-center gap-3 text-xs tracking-[0.2em] font-medium text-[#7B5CFF] uppercase mb-4">
-            <span>(05) — TOOLKIT</span>
+            <span>(05) - TOOLKIT</span>
             <div className="h-[1px] w-12 bg-[#7B5CFF]/40" />
           </div>
           <h2 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight text-[#F5F5F5]">

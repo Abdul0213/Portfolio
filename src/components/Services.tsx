@@ -53,7 +53,7 @@ export const Services: React.FC = () => {
     mm.add('(min-width: 0px)', () => {
       const cards = gsap.utils.toArray<HTMLElement>('.service-card');
 
-      // Cards keep full brightness while stacked — clear any dimming left on them
+      // Cards keep full brightness while stacked - clear any dimming left on them
       gsap.set(cards, { clearProps: 'filter,opacity' });
 
       cards.forEach((card, index) => {
@@ -105,7 +105,7 @@ export const Services: React.FC = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div>
             <div className="flex items-center gap-3 text-xs tracking-[0.2em] font-medium text-[#7B5CFF] uppercase mb-4">
-              <span>(02) — WHAT I DO</span>
+              <span>(02) - WHAT I DO</span>
               <div className="h-[1px] w-12 bg-[#7B5CFF]/40" />
             </div>
             <h2 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight text-[#F5F5F5]">
@@ -117,7 +117,7 @@ export const Services: React.FC = () => {
           </p>
         </div>
 
-        {/* Stacking Cards Container — the large gap is reading time before the next card slides over */}
+        {/* Stacking Cards Container - the large gap is reading time before the next card slides over */}
         <div
           ref={cardsContainerRef}
           className="relative flex flex-col gap-[30vh] lg:gap-[40vh] pb-16"

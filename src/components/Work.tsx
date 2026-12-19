@@ -157,7 +157,7 @@ export const Work: React.FC = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
           <div>
             <div className="flex items-center gap-3 text-xs tracking-[0.2em] font-medium text-[#7B5CFF] uppercase mb-4">
-              <span>(03) — SELECTED WORK</span>
+              <span>(03) - SELECTED WORK</span>
               <div className="h-[1px] w-12 bg-[#7B5CFF]/40" />
             </div>
             <h2 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl uppercase tracking-tight text-[#F5F5F5]">

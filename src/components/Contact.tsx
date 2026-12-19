@@ -268,7 +268,7 @@ export const Contact: React.FC<ContactProps> = ({ onShowToast }) => {
       <div className="max-w-[90rem] mx-auto">
         {/* Section Label */}
         <div className="contact-label flex items-center gap-3 text-xs tracking-[0.2em] font-medium text-[#7B5CFF] uppercase mb-4">
-          <span>(07) — CONTACT</span>
+          <span>(07) - CONTACT</span>
           <div className="contact-label-line h-[1px] w-12 bg-[#7B5CFF]/40 origin-left" />
         </div>
 
