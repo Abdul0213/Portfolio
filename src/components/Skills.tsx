@@ -60,42 +60,19 @@ export const Skills: React.FC = () => {
   // Recreated logo renderers in pure CSS & inline SVG
   const renderToolLogo = (tool: ToolItem) => {
     switch (tool.type) {
+      // Official marks, as SVG files in public/images/tools/
       case 'ps':
-        return (
-          <div
-            className="w-16 h-16 rounded-xl flex items-center justify-center font-display font-black text-2xl border border-[#31A8FF]/30 shadow-lg"
-            style={{ backgroundColor: tool.color, color: tool.textColor }}
-          >
-            Ps
-          </div>
-        );
+        return <img src="/images/tools/photoshop.svg" alt="" className="w-16 h-16 rounded-[0.9375rem] shadow-lg" draggable={false} />;
       case 'ai':
-        return (
-          <div
-            className="w-16 h-16 rounded-xl flex items-center justify-center font-display font-black text-2xl border border-[#FF9A00]/30 shadow-lg"
-            style={{ backgroundColor: tool.color, color: tool.textColor }}
-          >
-            Ai
-          </div>
-        );
+        return <img src="/images/tools/illustrator.svg" alt="" className="w-16 h-16 rounded-[0.9375rem] shadow-lg" draggable={false} />;
       case 'figma':
         return (
-          <div className="w-16 h-16 rounded-xl bg-[#1E1E1E] border border-white/20 p-2 flex flex-col justify-center items-center shadow-lg">
-            <svg viewBox="0 0 38 57" className="w-9 h-9" fill="none">
-              <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5z" fill="#1ABCFE" />
-              <path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5A9.5 9.5 0 1 1 0 47.5z" fill="#0ACF83" />
-              <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262" />
-              <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E" />
-              <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF" />
-            </svg>
+          <div className="w-16 h-16 rounded-xl bg-[#1E1E1E] border border-white/20 flex justify-center items-center shadow-lg">
+            <img src="/images/tools/figma.svg" alt="" className="h-9 w-auto" draggable={false} />
           </div>
         );
       case 'canva':
-        return (
-          <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-[#00C4CC] to-[#7D2AE8] flex items-center justify-center text-white font-serif font-bold italic text-[0.9375rem] shadow-lg">
-            Canva
-          </div>
-        );
+        return <img src="/images/tools/canva.svg" alt="" className="w-16 h-16 shadow-lg rounded-full" draggable={false} />;
       case 'capcut':
         return (
           <div className="w-16 h-16 rounded-xl bg-black border border-white/30 flex items-center justify-center shadow-lg">
